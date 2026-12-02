@@ -12,7 +12,7 @@ set -eu
 cd "$(dirname "$0")/.."
 
 # renovate: datasource=npm depName=markdownlint-cli2
-MARKDOWNLINT_CLI2_VERSION=0.24.0
+MARKDOWNLINT_CLI2_VERSION=0.24.2
 
 export NPM_CONFIG_UPDATE_NOTIFIER=false
 npx --yes "markdownlint-cli2@$MARKDOWNLINT_CLI2_VERSION" "**/*.md"
